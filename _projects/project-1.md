@@ -16,3 +16,6 @@ collection: Projects
 #### 2025년도 조사결과  
 [취약점 조사보고서(2023-2025) (PDF)](https://chungkeun-lee.github.io/files/분석대상_논문_초록정리.pdf)  
 [의료기기 인공지능 관련 규제 및 표준 조사보고서(2025) (PDF)]  
+
+#### 2026년도 조사결과  
+[취약점 조사보고서(2026) (PDF)](https://chungkeun-lee.github.io/files/Paperlist_2026.pdf)  
